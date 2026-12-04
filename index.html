@@ -6,8 +6,8 @@
     <meta name="theme-color" content="#0b151e">
     <link rel="icon" href="./assets/pulse-icon.png">
     <title>Kethra · Tower Defense</title>
-    <script type="module" crossorigin src="./assets/index-CgDq_igv.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-Cbqdce7O.css">
+    <script type="module" crossorigin src="./assets/index-CYLYBk_3.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-0Mq2SMho.css">
   </head>
   <body>
     <main class="game" aria-label="Kethra tower defense">
@@ -38,11 +38,7 @@
           <button type="button" id="zoom-reset" aria-label="Reset map view">1×</button>
           <button type="button" id="zoom-in" aria-label="Zoom in">+</button>
         </div>
-        <section id="upgrade-panel" class="upgrade-panel" aria-label="Tower upgrades" hidden>
-          <button type="button" class="upgrade-close" aria-label="Close tower upgrades">×</button>
-          <div id="upgrade-content"></div>
-          <p id="upgrade-credit-note" class="upgrade-credit-note" hidden></p>
-        </section>
+        <div id="upgrade-cards" class="upgrade-cards" role="group" aria-label="Tower upgrades" hidden></div>
         <div id="result" class="result" hidden role="status">
           <button type="button" id="result-close" aria-label="Close mission result">×</button>
           <p class="eyebrow">Frostline</p><h2 id="result-title"></h2><p id="result-detail"></p>
@@ -50,11 +46,12 @@
       </section>
       <footer class="controls">
         <div class="selection">
-          <img class="turret-icon" src="./assets/pulse-icon.png" alt="">
+          <img id="selection-icon" class="turret-icon" src="./assets/pulse-icon.png" alt="">
           <div aria-live="polite">
             <p id="selection-title">Protect the core</p>
             <p id="selection-detail">Tap a + pad to place Pulse before wave 1.</p>
           </div>
+          <button id="upgrade-confirm" class="secondary upgrade-confirm" type="button" hidden></button>
         </div>
         <div class="actions">
           <button id="restart" class="secondary" type="button" hidden>Restart</button>
