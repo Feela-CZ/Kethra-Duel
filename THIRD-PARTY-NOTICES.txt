@@ -45,8 +45,9 @@ SOFTWARE.
 Graphics and sound: Kenney (CC0 1.0).
 https://creativecommons.org/publicdomain/zero/1.0/
 
-Creature death sounds: mixes from 80 CC0 Creature SFX #2 by rubberduck (CC0 1.0).
-https://opengameart.org/content/80-cc0-creture-sfx-2
+Creature death sounds: Hissing Cockroach by Spoxe and Insect by NoisyRedFox (both CC0 1.0).
+https://freesound.org/people/Spoxe/sounds/459476/
+https://freesound.org/people/NoisyRedFox/sounds/760564/
 
 Barlow Condensed webfont
 
