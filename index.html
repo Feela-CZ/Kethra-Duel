@@ -3,11 +3,11 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-    <meta name="theme-color" content="#0a1119">
+    <meta name="theme-color" content="#0b151e">
     <link rel="icon" href="./assets/enemy-ufo-a.png">
     <title>Kethra · Tower Defense</title>
-    <script type="module" crossorigin src="./assets/index-CPcaLua1.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-CGbUt7EU.css">
+    <script type="module" crossorigin src="./assets/index-_siYQb5D.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BTaVz7kE.css">
   </head>
   <body>
     <main class="game" aria-label="Kethra tower defense">
@@ -32,13 +32,16 @@
         </div>
       </section>
       <footer class="controls">
-        <div class="selection" aria-live="polite">
-          <p id="selection-title">Pulse turret</p>
-          <p id="selection-detail">Tap a build pad. Tap again to confirm.</p>
+        <div class="selection">
+          <img class="turret-icon" src="./assets/weapon-turret.png" alt="">
+          <div aria-live="polite">
+            <p id="selection-title">Pulse turret</p>
+            <p id="selection-detail">Tap a build pad. Tap again to confirm.</p>
+          </div>
         </div>
         <div class="actions">
           <button id="restart" class="secondary" type="button" hidden>Restart</button>
-          <button id="deploy" class="primary" type="button" disabled>Start wave 1 <span aria-hidden="true">→</span></button>
+          <button id="deploy" class="primary" type="button" disabled>Start wave 1 <span class="launch-icon" aria-hidden="true"></span></button>
         </div>
       </footer>
     </main>
