@@ -6,8 +6,8 @@
     <meta name="theme-color" content="#0b151e">
     <link rel="icon" href="./assets/enemy-ufo-a.png">
     <title>Kethra · Tower Defense</title>
-    <script type="module" crossorigin src="./assets/index-_siYQb5D.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-BTaVz7kE.css">
+    <script type="module" crossorigin src="./assets/index-BIA0lxQd.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Bjy4i9wb.css">
   </head>
   <body>
     <main class="game" aria-label="Kethra tower defense">
@@ -25,6 +25,10 @@
       <section id="field" aria-label="Frostline battlefield">
         <div id="canvas"></div>
         <div id="pads" aria-label="Build pads"></div>
+        <div id="pad-offer" class="pad-offer" hidden aria-hidden="true">
+          <img src="./assets/weapon-turret.png" alt="">
+          <span id="pad-price"></span>
+        </div>
         <span class="gate ingress">IN</span>
         <span class="gate core">CORE</span>
         <div id="result" class="result" hidden role="status">
@@ -35,13 +39,17 @@
         <div class="selection">
           <img class="turret-icon" src="./assets/weapon-turret.png" alt="">
           <div aria-live="polite">
-            <p id="selection-title">Pulse turret</p>
-            <p id="selection-detail">Tap a build pad. Tap again to confirm.</p>
+            <p id="selection-title">Protect the core</p>
+            <p id="selection-detail">Tap a + pad to place Pulse before wave 1.</p>
           </div>
         </div>
         <div class="actions">
           <button id="restart" class="secondary" type="button" hidden>Restart</button>
           <button id="deploy" class="primary" type="button" disabled>Start wave 1 <span class="launch-icon" aria-hidden="true"></span></button>
+          <div id="wave-progress" class="wave-progress" hidden>
+            <p id="wave-progress-label"></p>
+            <progress id="drone-progress" aria-label="Drones dealt with in this wave"></progress>
+          </div>
         </div>
       </footer>
     </main>
