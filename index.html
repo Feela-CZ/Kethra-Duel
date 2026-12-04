@@ -4,10 +4,10 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
     <meta name="theme-color" content="#0b151e">
-    <link rel="icon" href="./assets/enemy-ufo-a.png">
+    <link rel="icon" href="./assets/pulse-icon.png">
     <title>Kethra · Tower Defense</title>
-    <script type="module" crossorigin src="./assets/index-BLt3fgaa.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-Bjy4i9wb.css">
+    <script type="module" crossorigin src="./assets/index-Bi7bBtl_.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Cvr8k2J7.css">
   </head>
   <body>
     <main class="game" aria-label="Kethra tower defense">
@@ -23,15 +23,23 @@
         </dl>
       </header>
       <section id="field" aria-label="Frostline battlefield">
-        <div id="canvas"></div>
-        <div id="pads" aria-label="Build pads"></div>
-        <div id="pad-offer" class="pad-offer" hidden aria-hidden="true">
-          <img src="./assets/pulse-icon.png" alt="">
-          <span id="pad-price"></span>
+        <div id="map-world">
+          <div id="canvas"></div>
+          <div id="pads" aria-label="Build pads"></div>
+          <div id="pad-offer" class="pad-offer" hidden aria-hidden="true">
+            <img src="./assets/pulse-icon.png" alt="">
+            <span id="pad-price"></span>
+          </div>
+          <span class="gate ingress">IN</span>
+          <span class="gate core">CORE</span>
         </div>
-        <span class="gate ingress">IN</span>
-        <span class="gate core">CORE</span>
+        <div class="map-controls" id="map-controls" role="group" aria-label="Map zoom">
+          <button type="button" id="zoom-out" aria-label="Zoom out" disabled>−</button>
+          <button type="button" id="zoom-reset" aria-label="Reset map view">1×</button>
+          <button type="button" id="zoom-in" aria-label="Zoom in">+</button>
+        </div>
         <div id="result" class="result" hidden role="status">
+          <button type="button" id="result-close" aria-label="Close mission result">×</button>
           <p class="eyebrow">Frostline</p><h2 id="result-title"></h2><p id="result-detail"></p>
         </div>
       </section>
