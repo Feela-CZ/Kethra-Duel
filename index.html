@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#0a1119">
+    <link rel="icon" href="./assets/enemy-ufo-a.png">
+    <title>Kethra · Tower Defense</title>
+    <script type="module" crossorigin src="./assets/index-CPcaLua1.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CGbUt7EU.css">
+  </head>
+  <body>
+    <main class="game" aria-label="Kethra tower defense">
+      <header class="hud">
+        <div class="brand">
+          <div><p class="eyebrow">KETHRA</p><h1>Frostline</h1></div>
+          <button type="button" class="sound" id="sound" aria-label="Mute sound" aria-pressed="false">Sound on</button>
+        </div>
+        <dl class="stats">
+          <div><dt>Wave</dt><dd id="wave">0 / 3</dd></div>
+          <div><dt>Core</dt><dd id="core">6 <span>/ 6</span></dd></div>
+          <div><dt>Credits</dt><dd id="credits">150</dd></div>
+        </dl>
+      </header>
+      <section id="field" aria-label="Frostline battlefield">
+        <div id="canvas"></div>
+        <div id="pads" aria-label="Build pads"></div>
+        <span class="gate ingress">IN</span>
+        <span class="gate core">CORE</span>
+        <div id="result" class="result" hidden role="status">
+          <p class="eyebrow">Frostline</p><h2 id="result-title"></h2><p id="result-detail"></p>
+        </div>
+      </section>
+      <footer class="controls">
+        <div class="selection" aria-live="polite">
+          <p id="selection-title">Pulse turret</p>
+          <p id="selection-detail">Tap a build pad. Tap again to confirm.</p>
+        </div>
+        <div class="actions">
+          <button id="restart" class="secondary" type="button" hidden>Restart</button>
+          <button id="deploy" class="primary" type="button" disabled>Start wave 1 <span aria-hidden="true">→</span></button>
+        </div>
+      </footer>
+    </main>
+  </body>
+</html>
