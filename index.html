@@ -6,8 +6,8 @@
     <meta name="theme-color" content="#0b151e">
     <link rel="icon" href="./assets/pulse-icon.png">
     <title>Kethra · Tower Defense</title>
-    <script type="module" crossorigin src="./assets/index-Bi7bBtl_.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-Cvr8k2J7.css">
+    <script type="module" crossorigin src="./assets/index-CHH5JkJJ.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BIoMqE0w.css">
   </head>
   <body>
     <main class="game" aria-label="Kethra tower defense">
@@ -38,6 +38,11 @@
           <button type="button" id="zoom-reset" aria-label="Reset map view">1×</button>
           <button type="button" id="zoom-in" aria-label="Zoom in">+</button>
         </div>
+        <section id="upgrade-panel" class="upgrade-panel" aria-label="Tower upgrades" hidden>
+          <button type="button" class="upgrade-close" aria-label="Close tower upgrades">×</button>
+          <div id="upgrade-content"></div>
+          <p id="upgrade-credit-note" class="upgrade-credit-note" hidden></p>
+        </section>
         <div id="result" class="result" hidden role="status">
           <button type="button" id="result-close" aria-label="Close mission result">×</button>
           <p class="eyebrow">Frostline</p><h2 id="result-title"></h2><p id="result-detail"></p>
