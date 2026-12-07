@@ -6,8 +6,8 @@
     <meta name="theme-color" content="#0b151e">
     <link rel="icon" href="./assets/pulse-icon.png">
     <title>Kethra · Tower Defense</title>
-    <script type="module" crossorigin src="./assets/index-vyjmpEHx.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-gph5Rhic.css">
+    <script type="module" crossorigin src="./assets/index-C9AsxZZg.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BHeztusw.css">
   </head>
   <body>
     <main class="game" aria-label="Kethra tower defense">
@@ -22,6 +22,15 @@
           <div><dt>Credits</dt><dd id="credits">150</dd></div>
         </dl>
       </header>
+      <nav class="map-toolbar" aria-label="Battle controls">
+        <button id="pause" class="secondary pause" type="button" aria-pressed="false" disabled>Pause</button>
+        <span class="toolbar-hint">Map view</span>
+        <div class="map-controls" id="map-controls" role="group" aria-label="Map zoom">
+          <button type="button" id="zoom-out" aria-label="Zoom out" disabled>−</button>
+          <button type="button" id="zoom-reset" aria-label="Reset map view">1×</button>
+          <button type="button" id="zoom-in" aria-label="Zoom in">+</button>
+        </div>
+      </nav>
       <section id="field" aria-label="Frostline battlefield">
         <div id="canvas"></div>
         <div id="map-world">
@@ -29,11 +38,7 @@
           <span class="gate ingress">IN</span>
           <span class="gate core">CORE</span>
         </div>
-        <div class="map-controls" id="map-controls" role="group" aria-label="Map zoom">
-          <button type="button" id="zoom-out" aria-label="Zoom out" disabled>−</button>
-          <button type="button" id="zoom-reset" aria-label="Reset map view">1×</button>
-          <button type="button" id="zoom-in" aria-label="Zoom in">+</button>
-        </div>
+        <p id="pause-state" class="pause-state" hidden role="status">Paused · Inspect your defense</p>
         <div id="upgrade-cards" class="upgrade-cards" role="group" aria-label="Tower upgrades" hidden></div>
         <div id="result" class="result" hidden role="status">
           <button type="button" id="result-close" aria-label="Close mission result">×</button>
@@ -41,16 +46,32 @@
         </div>
       </section>
       <footer class="controls">
+        <section id="wave-intel" class="wave-intel" aria-label="Next wave">
+          <p id="wave-intel-title">Next: wave 1</p>
+          <p id="wave-intel-detail">Choose your defense, then start when ready.</p>
+        </section>
         <div class="selection">
           <img id="selection-icon" class="turret-icon" src="./assets/pulse-icon.png" alt="">
           <div aria-live="polite">
             <p id="selection-title">Protect the core</p>
+            <p id="selection-summary" hidden></p>
             <p id="selection-detail">Tap a + pad to choose a tower.</p>
           </div>
         </div>
+        <p id="range-legend" class="range-legend" hidden>Solid: current · Dashed: preview</p>
+        <section id="reset-confirm" class="reset-confirm" hidden aria-labelledby="reset-question">
+          <div>
+            <p id="reset-question">Reset this mission?</p>
+            <p>All towers and progress will be lost.</p>
+          </div>
+          <div class="reset-actions">
+            <button id="reset-cancel" class="secondary" type="button">Keep playing</button>
+            <button id="reset-confirm-button" class="secondary danger" type="button">Reset mission</button>
+          </div>
+        </section>
         <div class="actions">
-          <button id="restart" class="secondary" type="button" hidden>Restart</button>
-          <button id="deploy" class="primary" type="button" disabled>Start wave 1 <span class="launch-icon" aria-hidden="true"></span></button>
+          <button id="restart" class="secondary" type="button">Reset</button>
+          <button id="deploy" class="primary" type="button" disabled>Start wave 1</button>
           <div id="wave-progress" class="wave-progress" hidden>
             <p id="wave-progress-label"></p>
             <progress id="drone-progress" aria-label="Drones dealt with in this wave"></progress>
