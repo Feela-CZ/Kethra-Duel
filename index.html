@@ -6,11 +6,11 @@
     <meta name="theme-color" content="#0b151e">
     <link rel="icon" href="./assets/pulse-icon.png">
     <title>Kethra · Tower Defense</title>
-    <script type="module" crossorigin src="./assets/index-aZb-06Ed.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-BHeztusw.css">
+    <script type="module" crossorigin src="./assets/index-BtqcDVXw.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-AHGDUGSI.css">
   </head>
   <body>
-    <main class="game" aria-label="Kethra tower defense">
+    <main hidden class="game" aria-label="Kethra tower defense">
       <header class="hud">
         <div class="brand">
           <div><p class="eyebrow">KETHRA</p><h1>Frostline</h1></div>
@@ -24,6 +24,7 @@
       </header>
       <nav class="map-toolbar" aria-label="Battle controls">
         <button id="pause" class="secondary pause" type="button" aria-pressed="false" disabled>Pause</button>
+        <button id="battle-menu" class="secondary" hidden>Menu</button><button id="battle-settings" class="secondary" hidden aria-label="Battle settings">Settings</button>
         <span class="toolbar-hint">Map view</span>
         <div class="map-controls" id="map-controls" role="group" aria-label="Map zoom">
           <button type="button" id="zoom-out" aria-label="Zoom out" disabled>−</button>
@@ -38,6 +39,8 @@
           <span class="gate ingress">IN</span>
           <span class="gate core">CORE</span>
         </div>
+        <p id="battle-loading" class="pause-state" hidden role="status">Loading battlefield…</p>
+        <p id="boss-status" hidden></p>
         <p id="pause-state" class="pause-state" hidden role="status">Paused · Inspect your defense</p>
         <div id="upgrade-cards" class="upgrade-cards" role="group" aria-label="Tower upgrades" hidden></div>
         <div id="result" class="result" hidden role="status">
@@ -46,6 +49,11 @@
         </div>
       </section>
       <footer class="controls">
+        <section id="ability-panel" hidden aria-label="Commander abilities">
+          <div class="ability-strip"><span id="reserve" role="meter" aria-valuemin="0" aria-valuemax="3" aria-label="Shared charges"><i></i><i></i><i></i></span><span id="charge-count"></span>
+          <button data-cast="overdrive">Overdrive</button><button data-cast="cryo">Cryo</button><button data-cast="orbital">Orbital</button></div>
+          <p id="cast-detail" hidden></p>
+        </section>
         <section id="wave-intel" class="wave-intel" aria-label="Next wave">
           <p id="wave-intel-title">Next: wave 1</p>
           <p id="wave-intel-detail">Choose your defense, then start when ready.</p>
