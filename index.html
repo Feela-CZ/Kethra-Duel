@@ -6,8 +6,8 @@
     <meta name="theme-color" content="#0b151e">
     <link rel="icon" href="./assets/pulse-icon.png">
     <title>Kethra · Tower Defense</title>
-    <script type="module" crossorigin src="./assets/index-SDGZCX8z.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-Dmj01GmT.css">
+    <script type="module" crossorigin src="./assets/index-BCdiNljg.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Dk_YYGCY.css">
   </head>
   <body>
     <dialog id="rotate" aria-labelledby="turn-title">
@@ -27,7 +27,7 @@
         </div>
         <dl class="stats">
           <div><dt>Wave</dt><dd id="wave">0 / 6</dd></div>
-          <div><dt>Core</dt><dd id="core">6 <span>/ 6</span></dd></div>
+          <div><dt id="defense-target">Hull</dt><dd id="core">6 <span>/ 6</span></dd></div>
           <div><dt>Credits</dt><dd id="credits">150</dd></div>
         </dl>
       </header>
@@ -46,8 +46,6 @@
         <div id="canvas"></div>
         <div id="map-world">
           <div id="pads" aria-label="Build pads"></div>
-          <span class="gate ingress">IN</span>
-          <span class="gate core">CORE</span>
         </div>
         <p id="battle-loading" class="pause-state" hidden role="status">Loading battlefield…</p>
         <p id="boss-status" hidden></p>
@@ -71,7 +69,7 @@
         <div class="selection">
           <img id="selection-icon" class="turret-icon" src="./assets/pulse-icon.png" alt="">
           <div aria-live="polite">
-            <p id="selection-title">Protect the core</p>
+            <p id="selection-title">Protect the site</p>
             <p id="selection-summary" hidden></p>
             <p id="selection-detail">Tap a + pad to choose a tower.</p>
           </div>
