@@ -6,11 +6,20 @@
     <meta name="theme-color" content="#0b151e">
     <link rel="icon" href="./assets/pulse-icon.png">
     <title>Kethra · Tower Defense</title>
-    <script type="module" crossorigin src="./assets/index-5Xq62rj0.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-CmB0G51Q.css">
+    <script type="module" crossorigin src="./assets/index-CRPr3ozD.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Dmj01GmT.css">
   </head>
   <body>
+    <dialog id="rotate" aria-labelledby="turn-title">
+      <svg viewBox="0 0 96 76" width="96" fill="none" stroke="currentColor" stroke-width="3">
+        <rect x="13" y="26" width="70" height="38" rx="6"/><path d="M75 41v9M24 19Q42 -3 66 15M55 16l12 1-1-12"/>
+      </svg>
+      <p class="eyebrow">Kethra · Beneath the Ice</p>
+      <h1 id="turn-title">Rotate your device</h1>
+      <p>Play in landscape with the long edge horizontal.</p>
+    </dialog>
     <main hidden class="game" aria-label="Kethra tower defense">
+      <div class="battle-top">
       <header class="hud">
         <div class="brand">
           <div><p class="eyebrow">KETHRA</p><h1>Frostline</h1></div>
@@ -32,6 +41,7 @@
           <button type="button" id="zoom-in" aria-label="Zoom in">+</button>
         </div>
       </nav>
+      </div>
       <section id="field" aria-label="Frostline battlefield">
         <div id="canvas"></div>
         <div id="map-world">
