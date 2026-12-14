@@ -6,8 +6,8 @@
     <meta name="theme-color" content="#0b151e">
     <link rel="icon" href="./assets/pulse-icon.png">
     <title>Kethra · Tower Defense</title>
-    <script type="module" crossorigin src="./assets/index-BtE1AV1X.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-Dqhji-z0.css">
+    <script type="module" crossorigin src="./assets/index-MUYykEmK.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-R_Wl7K78.css">
   </head>
   <body>
     <dialog id="rotate" aria-labelledby="turn-title">
@@ -34,12 +34,6 @@
       <nav class="map-toolbar" aria-label="Battle controls">
         <button id="pause" class="secondary pause" type="button" aria-pressed="false" disabled>Pause</button>
         <button id="battle-menu" class="secondary" hidden>Menu</button><button id="battle-settings" class="secondary" hidden aria-label="Battle settings">Settings</button>
-        <span class="toolbar-hint">Map view</span>
-        <div class="map-controls" id="map-controls" role="group" aria-label="Map zoom">
-          <button type="button" id="zoom-out" aria-label="Zoom out" disabled>−</button>
-          <button type="button" id="zoom-reset" aria-label="Reset map view">1×</button>
-          <button type="button" id="zoom-in" aria-label="Zoom in">+</button>
-        </div>
       </nav>
       </div>
       <section id="field" aria-label="Frostline battlefield">
@@ -85,6 +79,7 @@
             <button id="reset-confirm-button" class="secondary danger" type="button">Reset mission</button>
           </div>
         </section>
+        <button id="intel-button" type="button" aria-expanded="false" aria-controls="wave-intel" aria-label="Wave intelligence">i</button>
         <div class="actions">
           <button id="restart" class="secondary" type="button">Reset</button>
           <button id="deploy" class="primary" type="button" disabled>Start wave 1</button>
